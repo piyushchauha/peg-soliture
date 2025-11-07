@@ -3,10 +3,9 @@
         justify-content: center;
         align-items: center;
       }
-      
       #table {
         height: 500px;
-        width: 700px;
+        width: 100%;
       }
 
       tr {
@@ -62,13 +61,16 @@
         @media(max-width:576px){
           #table{
             height:400px;
-            width:410px;
+            width:100%;
           }
           td{
             /* border-width:4px; */
             text-align: -webkit-center;
-            height:62px;
-            width:66px;
+            /* height:62px;
+            width:66px; */
+              height:auto;
+            width:auto;
+            padding:12bkpx;
           }
           .mydiv {
         height: 25px;
