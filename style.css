@@ -1,0 +1,92 @@
+ .supermaincontainer {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      
+      #table {
+        height: 500px;
+        width: 700px;
+      }
+
+      tr {
+        border: 1px solid black;
+      }
+
+      td {
+        border: 1px solid black;
+        text-align: -webkit-center;
+        height: 84px;
+        width: 84px;
+      }
+
+      #td1 {
+        border: none;
+      }
+
+      .mydiv {
+        height: 50px;
+        width: 50px;
+        border-radius: 50%;
+        border: 1px solid black;
+        cursor: pointer;
+        background-color: black;
+      }
+
+      .toggle {
+        border: 5px solid red;
+      }
+
+      .white {
+        background-color: white;
+      }
+
+      .black {
+        background-color: black;
+      }
+
+      .resetbtn{
+        padding:10px 70px 10px 70px ;
+        font-size: 20px;
+        color: white;   
+        background-color:rgb(205, 27, 27); 
+        border-radius: 12px;
+       }
+
+      #resetbutton{
+         margin-top: 10px;
+         display: flex;
+         justify-content: center;
+        }
+
+        @media(max-width:576px){
+          #table{
+            height:400px;
+            width:410px;
+          }
+          td{
+            /* border-width:4px; */
+            text-align: -webkit-center;
+            height:62px;
+            width:66px;
+          }
+          .mydiv {
+        height: 25px;
+        width: 25px;
+        border-radius: 50%;
+        border: 1px solid black;
+        cursor: pointer;
+        background-color: black;
+      }
+       .toggle {
+        border: 2px solid red;
+      }
+
+      .white {
+        background-color: white;
+      }
+
+      .black {
+        background-color: black;
+      }
+        }
